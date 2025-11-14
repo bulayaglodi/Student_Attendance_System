@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student_attendance | add student</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <nav class="bg-success text-white p-2">
+
+        <h4><strong>Student Attendance</strong></h4>
+    </nav>
+
+    <div class="container p-4">
+        <h5>Add New Student</h5>
+
+        <form action="add" method="post">
+
+        {% csrf_token %}
+
+            <div class="">
+                <div>
+                    <lebal>Names</lebal>
+                    <input type="text" name="name" class="form-control" placeholder="Enter the name of Student">
+                </div>
+
+                <div class="mt-4">
+                    <lebal>ID</lebal>
+                    <input type="number" name="student_id" class="form-control" placeholder="Enter the ID of Student">
+                </div>
+
+                <div class="mt-4">
+                    <lebal>Presence Status</lebal>
+
+                     <select name="is_present" id="" class="form-control">
+                        <option value="true">Present</option>
+                        <option value="false">Absent</option>
+                     </select>
+                </div>
+            </div>
+            <div>
+                <lebal>Date</lebal>
+                    <input type="date" name="date" class="form-control" placeholder="Enter the Date">
+
+            </div>
+
+            <button type="submit" class="my-2 btn btn-success"> Add student</button>
+
+        </form>
+
+
+    </div>
+
+   
+   
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student_attendance | home page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <nav class="bg-success text-white p-2">
+
+        <h4><strong>Student Attendance</strong></h4>
+    </nav>
+
+    <div class="m-2">
+        <a href="studentAttendance/add" class="btn btn-sm btn-secondary mx-2">Add Student</a>
+    </div>
+
+    <div class="container">
+        <h5>All Students</h5>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Names</th>
+                    <th>Presence status</th>
+                    <th>Date</th> 
+                    <th>Update Attendance</th> 
+                    <th> Delete Student </th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for studentAttendance in allStudent %}
+                    <tr>
+
+                        <td>{{studentAttendance.student_id }}</td>
+                        <td><a href="/studentAttendance/view/{{ studentAttendance.id }}"> {{ studentAttendance.name }} </a></td>
+                        <td>{{studentAttendance.is_present}}</td>
+                        <td>{{studentAttendance.date}}</td>
+                        <td><a href="/studentAttendance/update/{{studentAttendance.id}}" class="text-primary">Update</a></td>
+                        <td><a href="/studentAttendance/delete/{{studentAttendance.id}}" class="text-danger">Delete</a></td>
+
+                     </tr>
+
+                {% endfor %}
+            </tbody>
+        </table>
+        
+
+    </div>
+
+
+   
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
+</body>
+</html>

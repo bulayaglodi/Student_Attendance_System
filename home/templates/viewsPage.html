@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance | View Student</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+     <nav class="bg-success text-white p-2">
+
+        <h4><strong>Student Attendance</strong></h4>
+    </nav>
+
+     <div class="container p-4">
+
+        <h5>STUDENT INFORMATION</h5>
+
+    </div>
+
+    <table class="table table-ms">
+        <thead>
+            
+            <tr>
+                <th>ID:</th>
+                <td> {{ studentAttendance.student_id }} </td>
+            </tr>
+            <tr>
+                <th> Name: </th>
+                <td>{{ studentAttendance.name }}</td>
+            </tr>
+            <tr>
+                <th>Presences Status</th>
+                <td> {{studentAttendance.is_present }}</td>
+            </tr>
+
+             <tr>
+                <th>Presences Status:</th>
+                <td> {{studentAttendance.is_present }}</td>
+            </tr>
+
+             <tr>
+                <th>Date:</th>
+                <td> {{studentAttendance.date }}</td>
+            </tr>
+
+
+        </thead>
+
+
+    </table>
+
+       
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
+</body>
+</html>
